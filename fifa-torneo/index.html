@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Torneo FIFA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Torneo FIFA</h1>
+
+  <!-- Agregar equipos -->
+  <section>
+    <h2>Equipos</h2>
+    <input type="text" id="teamInput" placeholder="Nombre del equipo">
+    <button onclick="addTeam()">Agregar equipo</button>
+    <ul id="teamList"></ul>
+    <button onclick="generateFixture()">Generar Liga</button>
+  </section>
+
+  <!-- Fixture -->
+  <section id="fixtureSection" style="display:none;">
+    <h2>Fixture - Liga ida y vuelta</h2>
+    <div id="fixture"></div>
+  </section>
+
+  <!-- Tabla -->
+  <section id="tableSection" style="display:none;">
+    <h2>Tabla de posiciones</h2>
+    <table id="standings">
+      <thead>
+        <tr>
+          <th>Equipo</th>
+          <th>Pts</th>
+          <th>GF</th>
+          <th>GC</th>
+          <th>DG</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="startQuadrangular()">Iniciar Cuadrangular</button>
+  </section>
+
+  <!-- Cuadrangular -->
+  <section id="quadrangularSection" style="display:none;">
+    <h2>Cuadrangular Final</h2>
+    <div id="quadrangularFixture"></div>
+    <table id="quadrangularTable">
+      <thead>
+        <tr>
+          <th>Equipo</th>
+          <th>Pts</th>
+          <th>GF</th>
+          <th>GC</th>
+          <th>DG</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="startFinal()">Iniciar Final</button>
+  </section>
+
+  <!-- Final -->
+  <section id="finalSection" style="display:none;">
+    <h2>Final Ida y Vuelta</h2>
+    <div id="finalFixture"></div>
+    <h3 id="champion"></h3>
+  </section>
+
+  <!-- Scripts -->
+  <script src="script/liga.js"></script>
+  <script src="script/cuadrangular.js"></script>
+  <script src="script/final.js"></script>
+  <script src="script/main.js"></script>
+</body>
+</html>
